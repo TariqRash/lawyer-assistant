@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mosaedi": {
+      "type": "http",
+      "url": "https://lawyer.ib.com.sa/mcp"
+    }
+  }
+}

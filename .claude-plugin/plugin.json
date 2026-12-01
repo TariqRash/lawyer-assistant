@@ -1,0 +1,20 @@
+{
+  "name": "mosaedi",
+  "displayName": "Mosaedi — IB Law",
+  "version": "1.0.0",
+  "description": "Connects Claude to a Saudi lawyer's own IB Law practice system: cases, hearings, deadlines, clients, invoices and the connected legal library. Includes cited review, research and drafting skills. Requires an IB Law subscription. Drafts need lawyer review and are not legal advice.",
+  "author": {
+    "name": "IB أعمال التكاملية",
+    "email": "support@ib.com.sa",
+    "url": "https://lawyer.ib.com.sa"
+  },
+  "homepage": "https://lawyer.ib.com.sa",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["legal", "law-firm", "practice-management", "saudi-arabia", "arabic", "mcp"],
+  "mcpServers": "./.mcp.json",
+  "icon": "assets/icon.png",
+  "documentationUrl": "https://lawyer.ib.com.sa/assistant",
+  "supportUrl": "https://lawyer.ib.com.sa/#faq",
+  "privacyPolicyUrl": "https://lawyer.ib.com.sa/privacy",
+  "termsOfServiceUrl": "https://lawyer.ib.com.sa/terms"
+}
