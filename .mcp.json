@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "mosaedi": {
+    "lawyer-assistant": {
       "type": "http",
       "url": "https://lawyer.ib.com.sa/mcp"
     }

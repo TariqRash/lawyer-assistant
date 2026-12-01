@@ -1,6 +1,6 @@
 ---
 name: hearing-preparation
-description: "Prepare a hearing or a hearing report using Mosaedi case evidence, session reports, tasks and the private legal library. Use for جهزني للجلسة، لخص ما حصل، تقرير الجلسات أو تقرير الأسبوع. Does not invent a report, hearing result or judicial deadline."
+description: "Prepare a hearing or a hearing report using Lawyer Assistant case evidence, session reports, tasks and the private legal library. Use for جهزني للجلسة، لخص ما حصل، تقرير الجلسات أو تقرير الأسبوع. Does not invent a report, hearing result or judicial deadline."
 ---
 
 # الاستعداد للجلسة وتقاريرها

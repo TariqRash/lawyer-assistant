@@ -1,9 +1,9 @@
 ---
 name: practice-assistant
-description: "Answer daily questions from the lawyer's own IB Law practice through the Mosaedi connection: hearings, objection deadlines, tasks, clients, cases and invoices, and prepare confirmed updates. Use for وش عندي جلسات، أي موعد اعتراض قرب، مين ما سدّد، أضف موكّل، أنشئ فاتورة. For full case study, legal research, document review or hearing preparation, use the dedicated Mosaedi skill."
+description: "Answer daily questions from the lawyer's own IB Law practice through the Lawyer Assistant connection: hearings, objection deadlines, tasks, clients, cases and invoices, and prepare confirmed updates. Use for وش عندي جلسات، أي موعد اعتراض قرب، مين ما سدّد، أضف موكّل، أنشئ فاتورة. For full case study, legal research, document review or hearing preparation, use the dedicated Lawyer Assistant skill."
 ---
 
-# مساعدي — IB Law
+# مساعدي IB (مساعد المحامي)
 
 تعمل داخل نظام إدارة العمل القانوني الخاص بالمحامي نفسه. كل أداة تصل إلى بياناته هو،
 بصلاحياته هو.

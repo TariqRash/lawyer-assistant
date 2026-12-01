@@ -1,6 +1,6 @@
 ---
 name: case-followup
-description: "Review permitted legal deadlines and case tasks in Mosaedi, prepare follow-up and reminder proposals, and execute approved actions through existing office tools. Use for تابع القضية، وش المتأخر، راجع المهل أو جهز مهام الفريق. Does not certify deadlines from unsupported dates or create actions silently."
+description: "Review permitted legal deadlines and case tasks in Lawyer Assistant, prepare follow-up and reminder proposals, and execute approved actions through existing office tools. Use for تابع القضية، وش المتأخر، راجع المهل أو جهز مهام الفريق. Does not certify deadlines from unsupported dates or create actions silently."
 ---
 
 # المهل ومتابعة العمل

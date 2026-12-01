@@ -1,6 +1,6 @@
 ---
 name: document-review
-description: "Review a contract, pleading, memorandum or related legal document from authorized Mosaedi case files, using the private legal library for support. Use for راجع العقد، عدّل المذكرة، اكتشف النواقص أو المخاطر. Produces proposed changes, not an executed contract or automatic filing."
+description: "Review a contract, pleading, memorandum or related legal document from authorized Lawyer Assistant case files, using the private legal library for support. Use for راجع العقد، عدّل المذكرة، اكتشف النواقص أو المخاطر. Produces proposed changes, not an executed contract or automatic filing."
 ---
 
 # مراجعة العقد أو المذكرة

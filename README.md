@@ -1,8 +1,16 @@
-# Mosaedi (مساعدي) — IB Law
+# Lawyer Assistant — مساعدي IB (مساعد المحامي)
 
-Mosaedi connects Claude to a Saudi lawyer's own IB Law practice system, so the lawyer can ask about cases, hearings, objection deadlines, clients and invoices, and prepare cited drafts, inside a conversation. Each office's data is isolated and every call runs with the signed-in user's own permissions.
+Lawyer Assistant connects Claude to a Saudi lawyer's own IB Law practice system, so the lawyer can ask about cases, hearings, objection deadlines, clients and invoices, and prepare cited drafts, inside a conversation. Each office's data is isolated and every call runs with the signed-in user's own permissions.
 
-يربط «مساعدي» حساب المحامي بنظام مكتبه في منصة المحامي من IB، بصلاحياته هو وعلى بيانات مكتبه وحده.
+يربط «مساعدي IB» حساب المحامي بنظام مكتبه في منصة المحامي من IB، بصلاحياته هو وعلى بيانات مكتبه وحده.
+
+It is built for lawyers and law offices in Saudi Arabia: litigation, case and hearing follow-up, objection and appeal deadlines, contract and memorandum review, Saudi legal research, clients, and billing.
+
+صُمّم للمحامين ومكاتب المحاماة في السعودية: متابعة القضايا والجلسات، مواعيد الاعتراض والاستئناف، مراجعة العقود والمذكرات، البحث في الأنظمة والأحكام، الموكلون، والأتعاب والفواتير.
+
+## Install
+
+Once listed, search for **Lawyer Assistant** in Claude's plugin directory and install it.
 
 ## Requirements
 
@@ -13,7 +21,7 @@ Some tools (legal library, case files, case workspace, messaging) depend on what
 
 ## Connect
 
-1. Install the plugin. In Claude Code, run `/mcp`, choose `mosaedi`, then authenticate.
+1. Install the plugin. In Claude Code, run `/mcp`, choose `lawyer-assistant`, then authenticate.
 2. Sign in with your office email and the verification step shown. Never paste a code into the conversation.
 3. Choose the office if you belong to several, review the requested access, and approve.
 
@@ -23,12 +31,12 @@ The server is `https://lawyer.ib.com.sa/mcp` (Streamable HTTP, OAuth 2.1 with PK
 
 | Skill | Use it for |
 | --- | --- |
-| `mosaedi:practice-assistant` | Daily questions: hearings, deadlines, clients, invoices |
-| `mosaedi:case-review` | Evidence-based case review with gaps and conditional paths |
-| `mosaedi:legal-research` | Research and judgments from the connected legal library |
-| `mosaedi:document-review` | Contract, pleading and memorandum review |
-| `mosaedi:hearing-preparation` | Hearing preparation and session reports |
-| `mosaedi:case-followup` | Overdue work, deadlines, and reminder previews |
+| `lawyer-assistant:practice-assistant` | Daily questions: hearings, deadlines, clients, invoices |
+| `lawyer-assistant:case-review` | Evidence-based case review with gaps and conditional paths |
+| `lawyer-assistant:legal-research` | Research and judgments from the connected legal library |
+| `lawyer-assistant:document-review` | Contract, pleading and memorandum review |
+| `lawyer-assistant:hearing-preparation` | Hearing preparation and session reports |
+| `lawyer-assistant:case-followup` | Overdue work, deadlines, and reminder previews |
 
 ## Example prompts
 
@@ -49,7 +57,7 @@ The server is `https://lawyer.ib.com.sa/mcp` (Streamable HTTP, OAuth 2.1 with PK
 
 Requests pass through the IB gateway to the user's office system. See the [privacy policy](https://lawyer.ib.com.sa/privacy) for data handling and retention, and the [terms](https://lawyer.ib.com.sa/terms).
 
-To disconnect, remove the `mosaedi` connection in Claude's settings. Support: [support@ib.com.sa](mailto:support@ib.com.sa) or the [FAQ](https://lawyer.ib.com.sa/#faq).
+To disconnect, remove the `lawyer-assistant` connection in Claude's settings. Support: [support@ib.com.sa](mailto:support@ib.com.sa) or the [FAQ](https://lawyer.ib.com.sa/#faq).
 
 ## Troubleshooting
 

@@ -1,6 +1,6 @@
 ---
 name: legal-research
-description: "Research a legal issue or compare judgments using only Mosaedi’s connected legal library. Use for ابحث عن السند، السوابق، التعليل، الأحكام المشابهة، التسبيب أو النتيجة المتوقعة. Read pinned source passages and amendments; disclose coverage gaps and do not use external legal sites."
+description: "Research a legal issue or compare judgments using only Lawyer Assistant’s connected legal library. Use for ابحث عن السند، السوابق، التعليل، الأحكام المشابهة، التسبيب أو النتيجة المتوقعة. Read pinned source passages and amendments; disclose coverage gaps and do not use external legal sites."
 ---
 
 # البحث والسوابق من مكتبتنا
