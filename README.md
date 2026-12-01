@@ -8,6 +8,27 @@ It is built for lawyers and law offices in Saudi Arabia: litigation, case and he
 
 صُمّم للمحامين ومكاتب المحاماة في السعودية: متابعة القضايا والجلسات، مواعيد الاعتراض والاستئناف، مراجعة العقود والمذكرات، البحث في الأنظمة والأحكام، الموكلون، والأتعاب والفواتير.
 
+## Who it is for
+
+Lawyers, legal consultants and law offices in Saudi Arabia who run their practice on IB Law, in Arabic or English.
+
+للمحامين والمستشارين القانونيين ومكاتب المحاماة في المملكة العربية السعودية، بالعربية أو الإنجليزية.
+
+## What it helps with
+
+| Task | المهمة | Examples |
+| --- | --- | --- |
+| Cases | متابعة القضايا | Find a case by name, court number or client; case summary; stage; gaps |
+| Hearings | الجلسات | Today's and this week's hearings; hearing preparation; session reports |
+| Deadlines | مواعيد الاعتراض والاستئناف | Closest deadlines with days remaining; overdue work |
+| Research | البحث القانوني والسوابق | Indexed Saudi laws, regulations, amendments, judgments and principles, with citations |
+| Contracts and memoranda | العقود والمذكرات | Review risks and gaps; propose wording; draft for approval |
+| Clients | الموكّلون | Find or add a client; draft a client update |
+| Fees | الأتعاب والفواتير | Draft invoices; overdue invoices; collection follow-up; expense previews |
+| Team | المهام والتذكيرات | Tasks; reminder and message previews, sent only after approval |
+
+Case files, the legal library and messaging are available where the office has them enabled.
+
 ## Install
 
 Once listed, search for **Lawyer Assistant** in Claude's plugin directory and install it.
@@ -45,6 +66,20 @@ The server is `https://lawyer.ib.com.sa/mcp` (Streamable HTTP, OAuth 2.1 with PK
 - `مين ما سدّد فاتورته؟` — Which invoices are unpaid?
 - `ادرس القضية واعرض أهم النواقص والخطوة التالية دون حفظ أو إرسال` — Review this case and show gaps and the next step, without saving or sending.
 - `جهزني للجلسة القادمة` — Prepare me for the next hearing.
+
+## Questions
+
+**Is this legal advice? / هل هي استشارة قانونية؟** No. It organises work and prepares drafts for a lawyer to review. لا، هي مسودات يراجعها المحامي.
+
+**Does it search the open web?** Its legal research uses only the connected library, states what it read, and says when support is missing.
+
+**Can other offices see my data? / هل يرى مكتب آخر بياناتي؟** No. Each connection is tied to one office and one user's permissions.
+
+**Can it file with a court?** No. It does not file or sign anything.
+
+**Who can use it?** Offices with an active or trial IB Law subscription.
+
+IB Lawyer is an independent private provider and is not affiliated with any court or government body.
 
 ## Safety
 

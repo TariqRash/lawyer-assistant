@@ -1,6 +1,6 @@
 ---
 name: legal-research
-description: "Research a legal issue or compare judgments using only Lawyer Assistant’s connected legal library. Use for ابحث عن السند، السوابق، التعليل، الأحكام المشابهة، التسبيب أو النتيجة المتوقعة. Read pinned source passages and amendments; disclose coverage gaps and do not use external legal sites."
+description: "Research a Saudi legal issue, law, regulation, judgment or precedent using only Lawyer Assistant’s connected legal library. Use for ابحث عن السند النظامي، النص النظامي، المادة، السوابق القضائية، الأحكام المشابهة، المبادئ القضائية، التسبيب، مقارنة نسخ النظام أو النتيجة المتوقعة, or Saudi legal research, find the article, similar judgments, compare versions. Reads pinned source passages and amendments, discloses coverage gaps and does not use external legal sites."
 ---
 
 # البحث والسوابق من مكتبتنا

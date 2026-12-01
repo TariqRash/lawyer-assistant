@@ -1,6 +1,6 @@
 ---
 name: case-review
-description: "Review a legal case through Lawyer Assistant: read authorized office evidence, build facts and issues, research the private legal library, and prepare a cited review and conditional outcome paths. Use for requests such as ادرس القضية، راجع الملف، ما موقفنا. Does not send, file, or approve work."
+description: "Review a legal case through Lawyer Assistant: read authorized office evidence, build a case summary, facts, timeline and issues, find gaps and opposing arguments, research the connected Saudi legal library, and prepare a cited review with conditional outcome paths. Use for ادرس القضية، دراسة قضية، ملخص القضية، راجع الملف، ما موقفنا، نقاط القوة والضعف, or review my case, summarize this case, case assessment. Does not send, file, or approve work."
 ---
 
 # دراسة القضية

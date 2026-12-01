@@ -1,6 +1,6 @@
 ---
 name: practice-assistant
-description: "Answer daily questions from the lawyer's own IB Law practice through the Lawyer Assistant connection: hearings, objection deadlines, tasks, clients, cases and invoices, and prepare confirmed updates. Use for وش عندي جلسات، أي موعد اعتراض قرب، مين ما سدّد، أضف موكّل، أنشئ فاتورة. For full case study, legal research, document review or hearing preparation, use the dedicated Lawyer Assistant skill."
+description: "Answer a lawyer's daily questions from their own IB Law office: today's and this week's hearings, objection and appeal deadlines, tasks, clients, cases, documents, unpaid invoices and fee collection; draft client updates and make confirmed changes. Use for وش عندي جلسات اليوم، جلسات هذا الأسبوع، أي موعد اعتراض قرب، مين ما سدّد، متابعة التحصيل، أضف موكّل، افتح قضية، أنشئ فاتورة، تحديث للموكّل، ملخص المكتب, or my hearings, my cases, unpaid invoices, add a client. For full case study, legal research, document review or hearing preparation, use the dedicated Lawyer Assistant skill."
 ---
 
 # مساعدي IB (مساعد المحامي)
