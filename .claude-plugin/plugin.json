@@ -1,10 +1,10 @@
 {
   "name": "lawyer-assistant",
-  "displayName": "Lawyer Assistant — مساعدي IB (مساعد المحامي)",
-  "version": "1.0.1",
+  "displayName": "Lawyer Assistant",
+  "version": "1.0.2",
   "description": "مساعدي IB (مساعد المحامي): the assistant for lawyers in Saudi Arabia. Connects Claude to your own IB Law office to follow cases, court hearings, objection deadlines, tasks, clients, contracts, memoranda and invoices, and to research Saudi laws and judgments in the connected library. Requires an IB Law subscription; some tools depend on your office's plan. Drafts need lawyer review and are not legal advice.",
   "author": {
-    "name": "IB أعمال التكاملية",
+    "name": "IB Lawyer",
     "email": "support@ib.com.sa",
     "url": "https://lawyer.ib.com.sa"
   },
@@ -71,7 +71,7 @@
     "السعودية"
   ],
   "mcpServers": "./.mcp.json",
-  "icon": "assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://lawyer.ib.com.sa/assistant",
   "supportUrl": "https://lawyer.ib.com.sa/#faq",
   "privacyPolicyUrl": "https://lawyer.ib.com.sa/privacy",
