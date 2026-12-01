@@ -1,7 +1,7 @@
 {
   "name": "lawyer-assistant",
   "displayName": "Lawyer Assistant",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "مساعدي IB (مساعد المحامي): assistant for lawyers and law offices in Saudi Arabia. Connects Claude to your own IB Law office: cases, court hearings, objection and appeal deadlines, tasks, clients, contracts, memoranda, invoices and reminders, plus cited research in indexed Saudi laws and judgments. يساعد المحامي السعودي في إدارة القضايا والجلسات ومواعيد الاعتراض والموكلين والعقود والمذكرات والفواتير والبحث القانوني. Requires an IB Law subscription; some tools depend on your office. Drafts need lawyer review and are not legal advice.",
   "author": {
     "name": "IB Lawyer",
